@@ -29,9 +29,6 @@ I built a Bayesian hierarchical geo-targeting model on ONS fertility, housing an
 I also work on policyholder digital twins.
 
 ## Also
-
-An outside-in eval of [Exa's /search](https://exa-pitch.vercel.app) ranking: 60 finance and legal queries, an LLM judge with kappa 0.84, and nDCG@10.
-
 **Stack.** Python, PyTorch/transformers, FastAPI, SQL, GCP, Next.js.
 
 [molyleelatham.com](https://molyleelatham.com) · [LinkedIn](https://www.linkedin.com/in/moly-leelatham/)
