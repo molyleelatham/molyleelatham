@@ -1,6 +1,6 @@
 # Moly Leelatham
 
-Data & AI Lead (growth) at CLARK (insurtech, UK, Switzerland and Germany), and an applied AI engineer working on agents, evals and measurement. Based in London, from Bangkok.
+Data & AI Lead (growth) at CLARK (insurtech, UK, Switzerland and Germany), and an applied AI engineer working on agents, evals and measurement. Based in London, from Bangkok. 3x Hackathon Winner contributing on backend engineering, data science and product.  
 
 I came from an economics, management and econometrics background, and I taught myself applied AI engineering. I am interested in turning qualitative, unstructured human signals into quantitative, structured ones, and in proving they hold up.
 
